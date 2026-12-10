@@ -1,31 +1,11 @@
-### Hi there 👋 I am Arvic.
+# Hi, I'm Arvic 👋
 
-I am a web developer with a strong understanding of front-end and back-end development,
-as well as database management and software design.
-I have experience with technologies such as
-[**React**](https://reactjs.org/),
-[**Vue**](https://vuejs.org/),
-and
-[**Laravel**](https://laravel.com/),
-but I am always looking to expand my skillset.
+I used to be a web developer with experience in modern frameworks.
 
-In addition to my development work, I also have a passion for teaching others about technology.
+Then a coding agent requested access to my soul, and I clicked **Allow**.
 
+**Can I still code by hand?** Of course. I could also churn my own butter.
 
-### Portfolio
-If you want to know more about me, visit my portfolio at:
-- [**kulotsystems.tech/portfolio**](https://kulotsystems.tech/portfolio)
+**Is my code any good?** It's never been better. I hope to read it someday.
 
-### Portfolio Mirrors
-In case the portfolio link above does not work, you can access the following mirror sites:
-
-- [kulotsystems.vercel.app](https://kulotsystems.vercel.app)
-- [kulotsystems.netlify.app](https://kulotsystems.netlify.app)
-- [kulotsystems.github.io](https://kulotsystems.github.io)
-
-
-<div align="right">
-    <small>
-        <a href="https://www.youtube.com/watch?v=ElJe5M54brI" target="_blank">#AlwaysBlue</a>
-    </small>
-</div>
+**Will AI replace me?** It can't. Someone has to click **Allow**.
